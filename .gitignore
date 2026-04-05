@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.local
+.env.production
+*.keystore
+*.jks
+build/
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+ios/Pods/
+android/.gradle/
